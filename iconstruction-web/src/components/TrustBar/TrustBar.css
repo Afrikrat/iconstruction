@@ -1,0 +1,53 @@
+.trust-bar {
+    background-color: var(--color-background);
+    padding: var(--spacing-md) 0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.trust-label {
+    text-align: center;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    color: var(--color-text-light);
+    margin-bottom: var(--spacing-md);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.logos-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--spacing-lg);
+    opacity: 0.8;
+}
+
+.logo-placeholder {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--color-text-light);
+    transition: all var(--transition-fast);
+    cursor: default;
+    padding: 0.5rem 1rem;
+    border: 1px solid transparent;
+    border-radius: var(--radius-sm);
+}
+
+.logo-placeholder:hover {
+    color: var(--color-gold-dark);
+    /* Gold hover */
+    background-color: rgba(255, 215, 0, 0.1);
+    border-color: rgba(255, 215, 0, 0.3);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    .logos-grid {
+        gap: var(--spacing-md);
+    }
+
+    .logo-placeholder {
+        font-size: 0.9rem;
+    }
+}
