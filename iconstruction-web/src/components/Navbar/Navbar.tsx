@@ -28,7 +28,6 @@ const Navbar = () => {
             <div className="container navbar-container">
                 <a href="/" className="navbar-logo">
                     <img src={logo} alt="Iconstruction Logo" />
-                    <span>Iconstruction</span>
                 </a>
 
                 <div className="navbar-links">

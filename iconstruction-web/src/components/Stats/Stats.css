@@ -1,6 +1,7 @@
 .stats-section {
     background-color: var(--color-primary);
-    color: var(--color-white);
+    color: #FFFFFF !important;
+    /* Force override */
     padding: var(--spacing-lg) 0;
     position: relative;
     overflow: hidden;
@@ -14,9 +15,9 @@
     left: 0;
     width: 100%;
     height: 100%;
-    background-image: radial-gradient(var(--color-white) 1px, transparent 1px);
+    background-image: radial-gradient(rgba(255, 255, 255, 0.2) 1px, transparent 1px);
     background-size: 20px 20px;
-    opacity: 0.05;
+    opacity: 0.1;
     pointer-events: none;
 }
 
@@ -33,23 +34,32 @@
     display: flex;
     flex-direction: column;
     gap: var(--spacing-xs);
+    align-items: center;
 }
 
 .stat-value {
     font-family: var(--font-heading);
-    font-size: 3.5rem;
+    font-size: 4rem;
+    /* Increased size */
     font-weight: 700;
-    color: var(--color-white);
-    /* Forced white for visibility */
-    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
-    display: block;
+    color: #FFFFFF;
+    /* Hardcoded white */
+    text-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    line-height: 1;
 }
 
 .stat-label {
-    font-size: 0.95rem;
-    color: rgba(255, 255, 255, 0.9);
-    /* Slightly off-white for hierarchy */
+    font-family: var(--font-body);
+    font-size: 1rem;
+    color: #F0F4F8;
+    /* Very light grey/white */
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 2px;
+    margin-top: 10px;
+    opacity: 1;
 }
